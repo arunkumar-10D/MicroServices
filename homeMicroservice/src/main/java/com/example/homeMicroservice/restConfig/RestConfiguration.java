@@ -12,6 +12,6 @@ public class RestConfiguration {
     @LoadBalanced
     public RestTemplate restTemplate (){
         RestTemplate restTemplate = new RestTemplate();
-        return restTemplate;
+        return  restTemplate;
     }
 }
